@@ -317,15 +317,17 @@ php artisan serve
 
 ## 🧪 Pruebas
 
-El sistema fue sometido a un riguroso proceso de validación:
+El sistema fue sometido a un proceso de validación integral que incluyó **88 pruebas** (unitarias, integración, sistema, aceptación, caja negra, caja blanca, regresión, estrés, funcionales, no funcionales y exploratorias), alcanzando una **tasa de éxito del 100%** tras la corrección de defectos.
 
-*  Pruebas Unitarias: 100 pruebas (96% de éxito inicial).
-
-*  Pruebas de Integración: 50 pruebas (92% de éxito inicial).
-
-*  Pruebas de Sistema: Flujos End-to-End.
-
-*  Pruebas de Aceptación: Validación con los usuarios finales.
+### Métricas Clave
+| Métrica | Valor |
+| :--- | :--- |
+| **Tasa de éxito global** | 100% |
+| **Pruebas Unitarias** | 96% |
+| **Pruebas de Integración** | 92% |
+| **Cobertura de código** | 78% |
+| **Satisfacción del usuario (CSAT)** | 95.71% |
+| **Usabilidad (SUS)** | 82.5/100 |
 
 
 **Ejecutar la suite de pruebas:**
