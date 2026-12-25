@@ -352,3 +352,9 @@ La implementación del sistema SIGPAZ ha producido una transformación sustancia
 
 ## 📜 Licencia
 📄 **Ver archivo [LICENSE](LICENSE) para más detalles.**.
+
+
+## ⚠️ Estado del Proyecto
+
+> **Versión de desarrollo / beta.**
+> Este repositorio contiene únicamente la estructura de código del proyecto con fines de desarrollo y evaluación. **No corresponde a una instalación en producción** ni incluye datos reales de usuarios. Las interfaces y funcionalidades pueden cambiar sin previo aviso.
